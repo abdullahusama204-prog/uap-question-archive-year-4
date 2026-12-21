@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<script>(function(){var p=location.pathname.toLowerCase();var f=p.substring(p.lastIndexOf("/")+1);if(f!==""&&f!=="home.html"&&f!=="index.html"&&f!=="signin.html"){document.documentElement.classList.add("auth-pending");}})();</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found - UAP Question Archive</title>
+    <meta name="description" content="This page couldn't be found. Browse semesters instead.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    
+    <meta property="og:title" content="Page not found - UAP Question Archive">
+    <meta property="og:description" content="This page couldn't be found. Browse semesters instead.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="UAP Question Archive">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="style.css?v=31">
+    <link rel="stylesheet" href="theme.css?v=30">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+<nav class="site-nav">
+    <div class="nav-inner">
+        <a href="home.html" class="brand">🎓 UAP Question Archive</a>
+
+        <div class="nav-search">
+            <input type="text" id="siteSearch" placeholder="Search semester, subject...">
+            <div id="searchResults" class="search-results"></div>
+        </div>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="home.html" data-i18n="nav.home">Home</a>
+            <a href="semester.html" data-i18n="nav.questions">Previous Questions</a>
+            <a href="notes.html" data-i18n="nav.notes">Notes</a>
+            <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+            <a href="about.html" data-i18n="nav.about">About</a>
+
+            <div class="nav-controls">
+                <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">বাং</button>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+                <a href="report.html" class="report-link" data-i18n="nav.report">🚩 Report</a>
+                <a href="signin.html" class="signin-link" data-i18n="nav.signin">🔒 Sign in</a>
+            </div>
+        </div>
+    </div>
+</nav>
+<main class="page-main">
+    <section class="hero">
+        <span class="eyebrow" data-i18n="notfound.eyebrow">404</span>
+        <h1 data-i18n="notfound.title">This page couldn't be found</h1>
+        <p data-i18n="notfound.subtitle">The link may be old, or the page may have moved. Start again below.</p>
+        <div class="hero-actions">
+            <a href="semester.html" class="btn-primary">📚 Previous Questions</a>
+            <a href="home.html" class="btn-secondary">← Home</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-brand">UAP Question Archive</div>
+    <p class="footer-tagline" data-i18n="footer.tagline">Previous questions, organized by semester &amp; batch.</p>
+    <div class="footer-links">
+        <a href="home.html" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="notes.html" data-i18n="nav.notes">Notes</a>
+        <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="updates.html" data-i18n="nav.updates">Updates</a>
+    </div>
+    <p class="footer-copy"><span data-i18n="footer.copy_prefix">Made with</span> <span>♥</span> <span data-i18n="footer.copy_suffix">for UAP students</span></p>
+</footer>
+
+<script>window.SITE_PREFIX = "/";</script>
+<script src="theme.js?v=30"></script>
+<script src="nav.js?v=30"></script>
+<script src="lang.js?v=31"></script>
+\n<script>window.SITE_PREFIX = "";</script>\n<script src="firebase-config.js?v=30"></script>\n<script defer src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>\n<script defer src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>\n<script src="auth.js?v=31"></script>\n\n<script src="site-links.js?v=33"></script>
+</body>
+
+</html>
