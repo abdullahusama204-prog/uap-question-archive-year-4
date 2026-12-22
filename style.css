@@ -885,6 +885,7 @@ html[data-theme="dark"] .section-heading{
 
 
 
+.crumbs,.breadcrumb{display:none!important}
 .crumbs{
     display: flex;
     flex-wrap: wrap;
