@@ -2342,6 +2342,7 @@ body.ct-paper-page .paper-group > .teacher-label{display:inline-block;max-width:
 }
 .batch.semester-grid > a{
     display:flex;
+    flex-direction:row;
     align-items:center;
     justify-content:space-between;
     width:100%;
