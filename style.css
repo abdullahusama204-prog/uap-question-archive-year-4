@@ -2332,3 +2332,91 @@ body.ct-paper-page .paper-group > .teacher-label{display:inline-block;max-width:
 .message h2 .batch-label { white-space: nowrap; }
 
 .crumbs{ width:100%; max-width:100%; justify-content:center; margin:0 auto 22px; padding:0 12px; text-align:center; }
+.batch.semester-grid{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    width:92%;
+    max-width:650px;
+    margin:50px auto;
+}
+.batch.semester-grid > a{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+    min-height:80px;
+    margin:0;
+    padding:18px 26px;
+    border:1px solid var(--card-border);
+    border-left:8px solid var(--gold);
+    border-radius:18px;
+    background:var(--card-bg);
+    color:var(--text);
+    font-size:20px;
+    font-weight:700;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(16,27,69,.14);
+    transition:.25s ease;
+}
+.batch.semester-grid > a::after{font-size:22px;color:var(--gold);}
+.batch.semester-grid > a .open-link{display:none;}
+.batch.semester-grid > a:hover,
+.batch.semester-grid > a:focus-visible{
+    background:linear-gradient(135deg,var(--navy),var(--navy-2));
+    color:var(--gold-2);
+    border-color:var(--gold);
+    transform:translateX(6px);
+}
+.batch.semester-grid > a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+.batch.semester-grid > a:hover > strong,
+.batch.semester-grid > a:focus-visible > strong{color:var(--gold-2);}
+
+.batch.exam-selector{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:26px;
+    width:100%;
+    max-width:none;
+    margin:38px auto 30px;
+}
+.batch.exam-selector > a.batch-select{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+    width:90%;
+    max-width:500px;
+    min-height:88px;
+    margin:0;
+    padding:20px 24px;
+    border:0;
+    border-radius:20px;
+    background:linear-gradient(135deg,var(--navy),var(--navy-2));
+    color:var(--gold-2);
+    font-size:1.9rem;
+    font-weight:700;
+    letter-spacing:.5px;
+    text-align:center;
+    box-shadow:0 14px 30px rgba(16,27,69,.28),inset 0 1px 1px rgba(255,255,255,.15);
+    transition:.25s ease;
+}
+.batch.exam-selector > a.batch-select .catalog-meta,
+.batch.exam-selector > a.batch-select::after{display:none;}
+.batch.exam-selector > a.batch-select:hover,
+.batch.exam-selector > a.batch-select:focus-visible{
+    background:linear-gradient(135deg,var(--gold),var(--gold-2));
+    color:var(--navy);
+    transform:translateY(-3px);
+    box-shadow:0 18px 36px rgba(16,27,69,.2);
+}
+.batch.exam-selector > a.batch-select:focus-visible{outline:3px solid var(--navy);outline-offset:3px;}
+.batch.exam-selector > a.batch-select:hover > strong{color:var(--navy);}
+.batch.exam-selector > a.batch-select:focus-visible > strong{color:var(--navy);}
+@media(max-width:600px){
+    .batch.semester-grid{width:92%;margin:34px auto;gap:12px;}
+    .batch.semester-grid > a{min-height:72px;padding:16px 18px;font-size:18px;}
+    .batch.exam-selector{gap:16px;margin:28px auto 24px;}
+    .batch.exam-selector > a.batch-select{width:92%;min-height:76px;padding:18px 20px;font-size:1.45rem;border-radius:16px;}
+}
