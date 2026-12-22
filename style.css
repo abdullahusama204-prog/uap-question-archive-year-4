@@ -2435,3 +2435,5 @@ body.paper-page .section-heading::before,body.paper-page .section-heading::after
 body.paper-page .paper-label,body.paper-page .teacher-label{display:inline-block;margin:0 .25rem 12px;text-align:center;vertical-align:baseline}
 body.paper-page .eyebrow{display:table;margin:0 auto 16px}
 @media(max-width:700px){body.paper-page .message,body.paper-page .paper-view.message{width:calc(100% - 20px);max-width:880px;margin:12px auto 28px;padding:clamp(18px,5vw,26px);border-radius:18px}body.paper-page .paper-card{max-width:100%}body.paper-page .question-image-grid .question-image,body.paper-page .question-image{width:100%;max-width:550px}body.paper-page .paper-group{margin:20px auto 26px}}
+
+body.paper-page .message .eyebrow{display:inline-block;background:var(--badge-bg);color:var(--badge-text);border:1px solid var(--badge-border);padding:6px 18px;border-radius:30px;font-size:12.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;margin:0 auto 16px}
