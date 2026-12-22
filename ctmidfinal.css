@@ -210,3 +210,28 @@ body{
 .batch a:hover > span,
 .batch a:focus-visible > span{ color:#F7EBC1; }
 .batch a:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }
+.batch:not(.exam-selector){
+    width:460px;
+    max-width:92%;
+    margin:22px auto 36px;
+}
+
+.batch:not(.exam-selector) > a.batch-select{
+    flex-direction:row;
+    justify-content:space-between;
+    min-height:56px;
+    box-sizing:border-box;
+    margin:10px 0;
+    padding:12px 20px;
+    border-left-width:6px;
+    border-radius:12px;
+    font-size:18px;
+}
+
+.batch:not(.exam-selector) > a.batch-select > .catalog-meta{
+    display:none;
+}
+
+.batch:not(.exam-selector) > a.batch-select::after{
+    font-size:19px;
+}
