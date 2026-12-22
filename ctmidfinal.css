@@ -211,7 +211,7 @@ body{
 .batch a:focus-visible > span{ color:#F7EBC1; }
 .batch a:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }
 .batch.ct-selector{
-    width:460px;
+    width:420px;
     max-width:92%;
     margin:22px auto 36px;
 }
@@ -219,13 +219,13 @@ body{
 .batch.ct-selector > a.batch-select{
     flex-direction:row;
     justify-content:space-between;
-    min-height:56px;
+    min-height:54px;
     box-sizing:border-box;
-    margin:10px 0;
-    padding:12px 20px;
+    margin:8px 0;
+    padding:12px 18px;
     border-left-width:6px;
     border-radius:12px;
-    font-size:18px;
+    font-size:16px;
 }
 
 .batch.ct-selector > a.batch-select > .catalog-meta{
@@ -233,5 +233,5 @@ body{
 }
 
 .batch.ct-selector > a.batch-select::after{
-    font-size:19px;
+    font-size:18px;
 }
