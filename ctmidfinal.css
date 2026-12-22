@@ -204,3 +204,9 @@ body{
     }
 
 }
+
+.batch a:hover > strong,
+.batch a:focus-visible > strong{ color:#fff; }
+.batch a:hover > span,
+.batch a:focus-visible > span{ color:#F7EBC1; }
+.batch a:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }

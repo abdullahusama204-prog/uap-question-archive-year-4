@@ -2330,3 +2330,5 @@ body.ct-paper-page .paper-group > .teacher-label{display:inline-block;max-width:
 
 /* Keep the batch label together on narrow screens. */
 .message h2 .batch-label { white-space: nowrap; }
+
+.crumbs{ width:100%; max-width:100%; justify-content:center; margin:0 auto 22px; padding:0 12px; text-align:center; }
