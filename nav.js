@@ -15,6 +15,7 @@
     }
 
     document.addEventListener("DOMContentLoaded", function () {
+        setMainNavigation();
         var toggle = document.getElementById("navToggle");
         var links  = document.getElementById("navLinks");
         if (!toggle || !links) return;
@@ -49,6 +50,52 @@
 
         setupAutoHide(links, toggle);
     });
+
+    function setMainNavigation() {
+        var parts = window.location.pathname.split("/").filter(Boolean);
+        var siteIndex = parts.findIndex(function (part) {
+            return part === "Main_Site_2_1-2_2" || /^Year_\d+_/.test(part);
+        });
+        var main = "";
+        if (siteIndex >= 0) {
+            var base = siteIndex ? "/" + parts.slice(0, siteIndex).join("/") : "";
+            main = base + "/Main_Site_2_1-2_2/";
+        } else if (/\.github\.io$/i.test(window.location.hostname)) {
+            main = "https://abdullahusama204-prog.github.io/uap-question-archive-final/";
+        } else {
+            return;
+        }
+        var nav = document.querySelector(".site-nav");
+        if (nav) {
+            nav.querySelectorAll("a").forEach(function (link) {
+                var label = (link.textContent || "").trim().toLowerCase();
+                var target = "";
+                if (link.classList.contains("brand") || label === "home") target = "home.html";
+                else if (label === "previous questions") target = "semester.html";
+                else if (label === "notes") target = "notes.html";
+                else if (label === "gallery") target = "gallery.html";
+                else if (label === "about") target = "about.html";
+                else if (link.classList.contains("report-link")) target = "report.html";
+                else if (link.classList.contains("signin-link")) target = "signin.html";
+                if (target) link.href = main + target;
+            });
+        }
+        var footer = document.querySelector(".site-footer");
+        if (footer) {
+            footer.querySelectorAll("a").forEach(function (link) {
+                var label = (link.textContent || "").trim().toLowerCase();
+                var target = "";
+                if (label === "home") target = "home.html";
+                else if (label === "all semesters" || label === "semester" || label === "previous questions") target = "semester.html";
+                else if (label === "about") target = "about.html";
+                else if (label === "notes") target = "notes.html";
+                else if (label === "gallery") target = "gallery.html";
+                else if (label === "contact") target = "contact.html";
+                else if (label === "updates") target = "updates.html";
+                if (target) link.href = main + target;
+            });
+        }
+    }
 
     
     function setupAutoHide(links, toggle) {
