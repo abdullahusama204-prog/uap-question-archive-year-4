@@ -2364,3 +2364,11 @@ body.ct-paper-page .paper-group > .teacher-label{display:inline-block;max-width:
   .batch a.catalog-card{min-height:58px;padding:8px 10px}
   .batch a.catalog-card strong{font-size:14px}
 }
+
+
+.page-main .paper-view{box-sizing:border-box;align-self:center;width:min(940px,calc(100% - 28px));max-width:940px;margin:24px auto 48px;text-align:center;min-width:0}
+.page-main .paper-view h1,.page-main .paper-view .section-heading,.page-main .paper-view .paper-kind{text-align:center}
+.page-main .paper-view .paper-group,.page-main .paper-view .question-image-grid{box-sizing:border-box;display:block!important;width:100%!important;max-width:100%;margin-left:auto!important;margin-right:auto!important;text-align:center;float:none!important}
+.page-main .paper-view .paper-card{box-sizing:border-box;display:block!important;width:100%;max-width:760px!important;margin:0 auto 22px!important;float:none!important;text-align:center}
+.page-main .paper-view .question-image{box-sizing:border-box;display:block!important;width:100%!important;max-width:720px!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;margin:0 auto!important;float:none!important}
+@media(max-width:640px){.page-main .paper-view{width:100%;margin:12px auto 28px;padding:16px 12px}.page-main .paper-view .paper-card{padding:8px}.page-main .paper-view .question-image{max-width:100%!important}}

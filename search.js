@@ -51,7 +51,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (/^[1-4][1-2]$/.test(normalizedQuery)) {
             normalizedQuery = normalizedQuery.charAt(0) + "dot" + normalizedQuery.charAt(1);
         }
-        const tokens = normalizedQuery ? normalizedQuery.split(/\s+/) : [];
+        const tokens = normalizedQuery ? normalizedQuery.split(/\s+/).map(function (token) { return /^[1-4][12]$/.test(token) ? token[0] + "dot" + token[1] : token; }) : [];
         if (!tokens.length) {
             resultsBox.innerHTML = "";
             closeResults();
@@ -61,7 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const matches = pages
             .filter(function (page) {
                 return tokens.every(function (token) {
-                    return page.searchText.includes(token);
+                    return page.searchText.includes(token) || page.searchText.replace(/\s+/g, "").includes(token);
                 });
             })
             .sort(function (a, b) {

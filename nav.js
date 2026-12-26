@@ -137,3 +137,18 @@
     }
 
 })();
+
+
+(function(){
+    var sites = {"Main_Site_2_1-2_2":"uap-question-archive-final","Year_1_1-1_2_Site":"uap-question-archive-year-1","Year_3_1-3_2_Site":"uap-question-archive-year-3","Year_4_1-4_2_Site":"uap-question-archive-year-4"};
+    var host = location.hostname.toLowerCase();
+    if (!host.endsWith(".github.io") && !host.endsWith(".web.app") && !host.endsWith(".firebaseapp.com")) return;
+    document.addEventListener("DOMContentLoaded",function(){
+        document.querySelectorAll("a[href]").forEach(function(link){
+            var raw = link.getAttribute("href");
+            if (!raw || !raw.startsWith("../")) return;
+            var match = raw.match(/^(?:\.\.\/)+(Main_Site_2_1-2_2|Year_1_1-1_2_Site|Year_3_1-3_2_Site|Year_4_1-4_2_Site)\/(.+)$/);
+            if (match) link.href = "https://abdullahusama204-prog.github.io/" + sites[match[1]] + "/" + match[2];
+        });
+    });
+})();

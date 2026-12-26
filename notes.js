@@ -27,8 +27,10 @@
     }
 
     function when(ts) {
-        if (!ts || !ts.toDate) return "";
-        return ts.toDate().toLocaleDateString("en-GB",
+        if (!ts) return "";
+        var date = typeof ts.toDate === "function" ? ts.toDate() : typeof ts.seconds === "number" ? new Date(ts.seconds * 1000) : null;
+        if (!date || isNaN(date.getTime())) return "";
+        return date.toLocaleDateString("en-GB",
             { day:"numeric", month:"short", year:"numeric" });
     }
 
@@ -141,7 +143,7 @@
     function apply() {
         var q    = (document.getElementById("noteSearch").value || "").trim();
         var normalizedQuery = normalizeSearchText(q);
-        var terms = normalizedQuery ? normalizedQuery.split(/\s+/) : [];
+        var terms = normalizedQuery ? normalizedQuery.split(/\s+/).map(function (token) { return /^[1-4][12]$/.test(token) ? token[0] + "dot" + token[1] : token; }) : [];
         var sem  = document.getElementById("noteSemester").value;
         var bat  = document.getElementById("noteBatch").value;
         var sort = document.getElementById("noteSort").value;

@@ -25,7 +25,7 @@
 
         var staticItems = [];
         strip.querySelectorAll(".gallery-item img").forEach(function (im) {
-            staticItems.push({ url: im.getAttribute("src"), caption: im.getAttribute("alt") || "" });
+            staticItems.push({ url: im.getAttribute("src"), full: im.getAttribute("data-full-src") || im.getAttribute("src"), caption: im.getAttribute("alt") || "" });
         });
 
         var host = strip.parentElement;
@@ -99,7 +99,7 @@
                     '<div class="gallery-strip">';
             staticItems.forEach(function (it) {
                 html += '<div class="gallery-item"><img src="' + esc(it.url) +
-                        '" alt="' + esc(it.caption) + '" loading="lazy"></div>';
+                        '" data-full-src="' + esc(it.full) + '" alt="' + esc(it.caption) + '" loading="lazy"></div>';
             });
             html += '</div></section>';
         }
